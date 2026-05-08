@@ -1,0 +1,78 @@
+2026-05-08 19:22:31.457 -03:00 [INF] Banco Digital API iniciada.
+2026-05-08 19:22:31.925 -03:00 [INF] Agência criada: 1 - Ag PJ Teste
+2026-05-08 19:22:32.002 -03:00 [INF] HTTP POST /api/agencias responded 201 in 461.4458 ms
+2026-05-08 19:22:32.155 -03:00 [INF] PJ criada: 1 CNPJ: 11.111.111/0001-11
+2026-05-08 19:22:32.162 -03:00 [INF] HTTP POST /api/clientes/pj responded 201 in 146.9315 ms
+2026-05-08 19:22:32.206 -03:00 [INF] HTTP GET /health responded 200 in 35.8530 ms
+2026-05-08 19:22:32.221 -03:00 [INF] Agência criada: 2 - Ag Contratacao
+2026-05-08 19:22:32.221 -03:00 [INF] HTTP POST /api/agencias responded 201 in 11.4433 ms
+2026-05-08 19:22:32.264 -03:00 [INF] PF criada: 2 CPF: 444.444.444-44
+2026-05-08 19:22:32.265 -03:00 [INF] HTTP POST /api/clientes/pf responded 201 in 19.1374 ms
+2026-05-08 19:22:32.356 -03:00 [INF] Contratação 1 criada (PENDENTE) e publicada na fila. Cliente: 2 Produto: CARTAO
+2026-05-08 19:22:32.358 -03:00 [INF] HTTP POST /api/contratacoes responded 202 in 87.8124 ms
+2026-05-08 19:22:32.363 -03:00 [INF] Agência criada: 3 - Ag Status
+2026-05-08 19:22:32.363 -03:00 [INF] HTTP POST /api/agencias responded 201 in 0.7495 ms
+2026-05-08 19:22:32.377 -03:00 [INF] PF criada: 3 CPF: 555.555.555-55
+2026-05-08 19:22:32.378 -03:00 [INF] HTTP POST /api/clientes/pf responded 201 in 1.2249 ms
+2026-05-08 19:22:32.382 -03:00 [INF] Contratação 2 criada (PENDENTE) e publicada na fila. Cliente: 3 Produto: EMPRESTIMO
+2026-05-08 19:22:32.383 -03:00 [INF] HTTP POST /api/contratacoes responded 202 in 4.3467 ms
+2026-05-08 19:22:32.413 -03:00 [INF] HTTP GET /api/contratacoes/2 responded 200 in 29.8913 ms
+2026-05-08 19:22:32.417 -03:00 [INF] HTTP POST /api/contratacoes responded 404 in 2.1366 ms
+2026-05-08 19:22:32.421 -03:00 [INF] HTTP GET /api/agencias/99999 responded 404 in 3.0229 ms
+2026-05-08 19:22:32.423 -03:00 [INF] Agência criada: 4 - Ag PF Teste
+2026-05-08 19:22:32.423 -03:00 [INF] HTTP POST /api/agencias responded 201 in 0.8758 ms
+2026-05-08 19:22:32.424 -03:00 [INF] PF criada: 4 CPF: 111.111.111-01
+2026-05-08 19:22:32.425 -03:00 [INF] HTTP POST /api/clientes/pf responded 201 in 1.1483 ms
+2026-05-08 19:22:32.426 -03:00 [INF] Agência criada: 5 - Agência Teste
+2026-05-08 19:22:32.426 -03:00 [INF] HTTP POST /api/agencias responded 201 in 0.7503 ms
+2026-05-08 19:22:32.428 -03:00 [INF] HTTP GET /api/contratacoes/99999 responded 404 in 0.8272 ms
+2026-05-08 19:22:32.430 -03:00 [INF] Agência criada: 6 - Ag CPF Dup
+2026-05-08 19:22:32.430 -03:00 [INF] HTTP POST /api/agencias responded 201 in 0.6881 ms
+2026-05-08 19:22:32.432 -03:00 [INF] PF criada: 5 CPF: 222.222.222-22
+2026-05-08 19:22:32.432 -03:00 [INF] HTTP POST /api/clientes/pf responded 201 in 1.2000 ms
+2026-05-08 19:22:32.433 -03:00 [INF] HTTP POST /api/clientes/pf responded 400 in 0.9605 ms
+2026-05-08 19:22:32.435 -03:00 [INF] Agência criada: 7 - Ag CNPJ Dup
+2026-05-08 19:22:32.436 -03:00 [INF] HTTP POST /api/agencias responded 201 in 0.7051 ms
+2026-05-08 19:22:32.437 -03:00 [INF] PJ criada: 6 CNPJ: 22.222.222/0001-22
+2026-05-08 19:22:32.437 -03:00 [INF] HTTP POST /api/clientes/pj responded 201 in 1.3846 ms
+2026-05-08 19:22:32.440 -03:00 [INF] HTTP POST /api/clientes/pj responded 400 in 1.5773 ms
+2026-05-08 19:22:32.441 -03:00 [INF] HTTP POST /api/clientes/pf responded 404 in 0.6336 ms
+2026-05-08 19:51:58.646 -03:00 [INF] Banco Digital API iniciada.
+2026-05-08 19:51:59.069 -03:00 [INF] Agência criada: 1 - Ag PJ Teste
+2026-05-08 19:51:59.089 -03:00 [INF] HTTP POST /api/agencias responded 201 in 377.8867 ms
+2026-05-08 19:51:59.231 -03:00 [INF] PJ criada: 1 CNPJ: 11.111.111/0001-11
+2026-05-08 19:51:59.238 -03:00 [INF] HTTP POST /api/clientes/pj responded 201 in 139.9424 ms
+2026-05-08 19:51:59.257 -03:00 [INF] HTTP GET /health responded 200 in 11.3286 ms
+2026-05-08 19:51:59.268 -03:00 [INF] Agência criada: 2 - Ag Contratacao
+2026-05-08 19:51:59.269 -03:00 [INF] HTTP POST /api/agencias responded 201 in 9.8798 ms
+2026-05-08 19:51:59.307 -03:00 [INF] PF criada: 2 CPF: 444.444.444-44
+2026-05-08 19:51:59.308 -03:00 [INF] HTTP POST /api/clientes/pf responded 201 in 18.5305 ms
+2026-05-08 19:51:59.394 -03:00 [INF] Contratação 1 criada (PENDENTE) e publicada na fila. Cliente: 2 Produto: CARTAO
+2026-05-08 19:51:59.396 -03:00 [INF] HTTP POST /api/contratacoes responded 202 in 82.9808 ms
+2026-05-08 19:51:59.400 -03:00 [INF] Agência criada: 3 - Ag Status
+2026-05-08 19:51:59.401 -03:00 [INF] HTTP POST /api/agencias responded 201 in 0.6982 ms
+2026-05-08 19:51:59.416 -03:00 [INF] PF criada: 3 CPF: 555.555.555-55
+2026-05-08 19:51:59.416 -03:00 [INF] HTTP POST /api/clientes/pf responded 201 in 1.3470 ms
+2026-05-08 19:51:59.422 -03:00 [INF] Contratação 2 criada (PENDENTE) e publicada na fila. Cliente: 3 Produto: EMPRESTIMO
+2026-05-08 19:51:59.423 -03:00 [INF] HTTP POST /api/contratacoes responded 202 in 5.1357 ms
+2026-05-08 19:51:59.456 -03:00 [INF] HTTP GET /api/contratacoes/2 responded 200 in 32.1389 ms
+2026-05-08 19:51:59.458 -03:00 [INF] HTTP POST /api/contratacoes responded 404 in 1.2445 ms
+2026-05-08 19:51:59.462 -03:00 [INF] HTTP GET /api/agencias/99999 responded 404 in 3.2441 ms
+2026-05-08 19:51:59.464 -03:00 [INF] Agência criada: 4 - Ag PF Teste
+2026-05-08 19:51:59.464 -03:00 [INF] HTTP POST /api/agencias responded 201 in 0.6784 ms
+2026-05-08 19:51:59.465 -03:00 [INF] PF criada: 4 CPF: 111.111.111-01
+2026-05-08 19:51:59.466 -03:00 [INF] HTTP POST /api/clientes/pf responded 201 in 1.2904 ms
+2026-05-08 19:51:59.467 -03:00 [INF] Agência criada: 5 - Agência Teste
+2026-05-08 19:51:59.468 -03:00 [INF] HTTP POST /api/agencias responded 201 in 0.8043 ms
+2026-05-08 19:51:59.469 -03:00 [INF] HTTP GET /api/contratacoes/99999 responded 404 in 0.6571 ms
+2026-05-08 19:51:59.471 -03:00 [INF] Agência criada: 6 - Ag CPF Dup
+2026-05-08 19:51:59.471 -03:00 [INF] HTTP POST /api/agencias responded 201 in 0.6657 ms
+2026-05-08 19:51:59.472 -03:00 [INF] PF criada: 5 CPF: 222.222.222-22
+2026-05-08 19:51:59.473 -03:00 [INF] HTTP POST /api/clientes/pf responded 201 in 1.1712 ms
+2026-05-08 19:51:59.474 -03:00 [INF] HTTP POST /api/clientes/pf responded 400 in 0.8705 ms
+2026-05-08 19:51:59.475 -03:00 [INF] Agência criada: 7 - Ag CNPJ Dup
+2026-05-08 19:51:59.476 -03:00 [INF] HTTP POST /api/agencias responded 201 in 0.6609 ms
+2026-05-08 19:51:59.477 -03:00 [INF] PJ criada: 6 CNPJ: 22.222.222/0001-22
+2026-05-08 19:51:59.477 -03:00 [INF] HTTP POST /api/clientes/pj responded 201 in 1.2452 ms
+2026-05-08 19:51:59.479 -03:00 [INF] HTTP POST /api/clientes/pj responded 400 in 1.2422 ms
+2026-05-08 19:51:59.481 -03:00 [INF] HTTP POST /api/clientes/pf responded 404 in 0.7280 ms
